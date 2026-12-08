@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+data/
+*.pt
+!model/ddpm_cfg_mnist.pt
+!model/mnist_classifier.pt
+*.pth
+*.pdf
+REPORT.typ
+outputs/smoke/
+outputs/cond_unet_path.svg
+outputs/mini_unet_arch_v2.svg
