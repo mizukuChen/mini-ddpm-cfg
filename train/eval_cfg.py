@@ -159,8 +159,9 @@ def plot_cfg_tradeoff_chart(cfg_results: list[dict[str, Any]], out_path: Path) -
         ax1.annotate(f"{y:.2f}%", (x, y), textcoords="offset points", xytext=(0, 7), ha="center", fontsize=8.5)
     ax1.set_xlabel("CFG Scale (s)")
     ax1.set_ylabel("Conditional Accuracy (%)")
-    ax1.set_title("Accuracy vs. CFG Scale")
+    ax1.set_title("Accuracy vs. CFG Scale", pad=8)
     ax1.set_xticks(scales)
+    ax1.set_ylim(0, 114)
     ax1.grid(True, linestyle="--", alpha=0.4)
 
     ax2.plot(scales, l2_dists, marker="^", linewidth=2.0, color="#059669")
@@ -168,8 +169,9 @@ def plot_cfg_tradeoff_chart(cfg_results: list[dict[str, Any]], out_path: Path) -
         ax2.annotate(f"{y:.2f}", (x, y), textcoords="offset points", xytext=(0, 7), ha="center", fontsize=8.5)
     ax2.set_xlabel("CFG Scale (s)")
     ax2.set_ylabel("Intra-class Pairwise L2 Distance")
-    ax2.set_title("Feature Diversity vs. CFG Scale")
+    ax2.set_title("Feature Diversity vs. CFG Scale", pad=8)
     ax2.set_xticks(scales)
+    ax2.margins(y=0.18)
     ax2.grid(True, linestyle="--", alpha=0.4)
 
     ax3.plot(scales, times, marker="s", linewidth=2.0, color="#dc2626")
@@ -177,8 +179,9 @@ def plot_cfg_tradeoff_chart(cfg_results: list[dict[str, Any]], out_path: Path) -
         ax3.annotate(f"{y:.2f}s\n({nfe}x)", (x, y), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=8)
     ax3.set_xlabel("CFG Scale (s)")
     ax3.set_ylabel("Median Total Time (s)")
-    ax3.set_title("Sampling Time (1x vs 2x NFE)")
+    ax3.set_title("Sampling Time (1x vs 2x NFE)", pad=8)
     ax3.set_xticks(scales)
+    ax3.set_ylim(min(times) * 0.85, max(times) * 1.18)
     ax3.grid(True, linestyle="--", alpha=0.4)
 
     plt.tight_layout()
