@@ -4,6 +4,13 @@
 
 完整实验分析、原理说明与可视化讨论请见实验报告：[REPORT.md](REPORT.md)。
 
+> **Mini-DDPM 系列仓库导航**
+> - 题目 1｜MNIST 无条件 DDPM：[mini-ddpm-mnist](https://github.com/mizukuChen/mini-ddpm-mnist)
+> - 题目 2｜MNIST 类别条件 DDPM + DDIM：[mini-ddpm-conditional](https://github.com/mizukuChen/mini-ddpm-conditional)
+> - 题目 3｜WebGPU 浏览器端部署：[mini-ddpm](https://github.com/mizukuChen/mini-ddpm)（[在线演示](https://mizukuChen.github.io/mini-ddpm/)）
+> - 题目 4｜MNIST 无分类器引导（CFG）：**mini-ddpm-cfg**（当前仓库）
+> - 题目 5–8｜CIFAR-10 VAE / LDM / 潜空间消融 / CFG：[mini-ddpm-cifar](https://github.com/mizukuChen/mini-ddpm-cifar)
+
 ---
 
 ## 1. 项目目录结构
